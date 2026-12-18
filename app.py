@@ -13,7 +13,7 @@ if modulo == "Listas":
   
 modulo = st.selectbox("Seleccione un un modulo",["Listas","Arreglos","Funciones","Poo"])
 
-if modulo == "Listas":
+if modulo == "Lista":
   st.write("Te encuentras en el modulo de Listas")
 elif modulo == "Arreglos":
   st.write("Te encuentras en el modulo de Arreglos")
